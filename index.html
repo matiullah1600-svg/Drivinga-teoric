@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driving Teórica</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f4f7;
+  color: #222;
+}
+
+header {
+  background: #d71920;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+button {
+  background: #d71920;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.answer {
+  display: none;
+  background: #e8f5e9;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.option {
+  background: #f1f1f1;
+  color: #222;
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 8px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚗 Driving Teórica</h1>
+  <p>Preguntas para practicar</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Tema 9 — Adelantamientos</h2>
+
+<h3>Pregunta 1</h3>
+<p>¿Está permitido adelantar por la derecha?</p>
+
+<button class="option">A) No, nunca.</button>
+<button class="option">B) Sí, siempre.</button>
+<button class="option">C) Sí, en algunos casos permitidos.</button>
+
+<button onclick="showAnswer(1)">Ver respuesta</button>
+
+<div id="answer1" class="answer">
+✅ <b>Respuesta: C</b><br>
+Sí, pero solamente en los casos permitidos.
+</div>
+</div>
+
+
+<div class="card">
+
+<h3>Pregunta 2</h3>
+<p>Al adelantar a un ciclista, ¿qué separación lateral se debe dejar?</p>
+
+<button class="option">A) 1 metro.</button>
+<button class="option">B) Al menos 1,50 metros.</button>
+<button class="option">C) 50 centímetros.</button>
+
+<button onclick="showAnswer(2)">Ver respuesta</button>
+
+<div id="answer2" class="answer">
+✅ <b>Respuesta: B</b><br>
+Hay que dejar al menos 1,50 metros de separación lateral.
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>Pregunta 3</h3>
+<p>¿Está permitido adelantar en un paso para peatones?</p>
+
+<button class="option">A) Sí, siempre.</button>
+<button class="option">B) No, siempre está prohibido.</button>
+<button class="option">C) Sí, si se puede detener a tiempo ante un peligro.</button>
+
+<button onclick="showAnswer(3)">Ver respuesta</button>
+
+<div id="answer3" class="answer">
+✅ <b>Respuesta: C</b><br>
+Se puede cuando se circula a una velocidad suficientemente reducida para poder detenerse a tiempo.
+</div>
+
+</div>
+
+</div>
+
+<script>
+function showAnswer(number) {
+  document.getElementById("answer" + number).style.display = "block";
+}
+</script>
+
+</body>
+  </html>
